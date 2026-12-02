@@ -1,4 +1,3 @@
-<img width="820" height="592" alt="Screenshot 2026-12-03 013500" src="https://github.com/user-attachments/assets/d76ef83c-4e88-4327-868e-95d3bb63b894" /># Detecting-steganography-with-tools-like-StegExpose-analyzing-file-signatures
 ## AIM:
 To detect hidden data using steganography detection tools like StegExpose and analyze file signatures for authenticity and manipulation.
 ## Requirements:
